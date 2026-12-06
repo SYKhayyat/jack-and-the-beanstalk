@@ -20,6 +20,9 @@ services:
 
     healthCheckPath: /healthz
 
+    # Custom domain: jack.siachshai.online (add manually in Render dashboard → Settings → Custom Domains)
+    # Cloudflare DNS: CNAME jack → <render-target>.onrender.com (proxied)
+
     envVars:
       - key: PYTHON_VERSION
         value: "3.12.8"
